@@ -1,1 +1,0 @@
-# Suniy-intelekt-Amaliy-
